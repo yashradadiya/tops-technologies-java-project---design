@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="12dp" android:background="#FFFFFF"
+    android:layout_margin="8dp">
+    <TextView android:id="@+id/tvTitle" style="@style/TextHeading" android:text="Notice Title"/>
+    <TextView android:id="@+id/tvDesc" style="@style/TextBody" android:text="Details here"/>
+    <TextView android:id="@+id/tvDate" style="@style/TextBody" android:text="2025-11-06"/>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="@color/colorBackground">
+    <TextView style="@style/TextHeading" android:text="Profile"/>
+    <TextView style="@style/TextBody" android:text="Name: Yash Radadiya" android:layout_marginTop="8dp"/>
+    <TextView style="@style/TextBody" android:text="Flat: A-101"/>
+    <TextView style="@style/TextBody" android:text="Phone: +91 91579 06543"/>
+</LinearLayout>
